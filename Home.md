@@ -1,3 +1,5 @@
+![Revature logo](https://github.com/genesisb17/RideShare/raw/master/rideshare/src/main/webapp/static/images/rev-brand.png)
+
 # Training Wheels - Ride sharing application
 **Training Wheels** is a ride sharing application for Revature associates. All associates can log in via Slack and submit requests to organize travel plans with their co-workers. A user who wants to offer rides can register a car with their account and submit a ride offer. Offers consist of a departure time, a starting location, and a destination. Any associates who need a ride can coordinate with drivers who have made an offer via Training Wheels.
 
