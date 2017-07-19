@@ -4,3 +4,7 @@
 Administrators can view a list of all rides that have occurred, add and remove points of interest (specific locations where users can travel to or from), and view a list of all users.
 
 A Slack integration is available that allows power users to create offers and requests from within Slack.
+
+
+## Development & Conventions
+- [Development Process](https://github.com/genesisb17/RideShare/wiki/Development-Process)
