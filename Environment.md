@@ -13,6 +13,7 @@ For all dependencies, please consult the [pom.xml](https://github.com/genesisb17
 
 
 ## Environment Variables
+These must be set prior to running the program. Ask your team lead for their values.
 
 - `RIDESHARE_DATABASE_URL`
 - `RIDESHARE_DATABASE_USERNAME`
