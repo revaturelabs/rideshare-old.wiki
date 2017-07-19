@@ -14,7 +14,7 @@ Please follow the issue template provided in the form. Complete the following:
 
 An issue must be assigned a descriptive label:
 
-- **Feature:** new functionality for Caliber, such as a new graph or workflow
+- **Feature:** new functionality for the application, such as a new graph or workflow
 - **Bug:** reporting unexpected behavior in the production system
 - **Enhancement:** new ways to improve non-functional requirements (performance, security, maintainability, etc)
 - **Cosmetic:** UI/UX improvements, alignment with Revature branding guidelines, etc
