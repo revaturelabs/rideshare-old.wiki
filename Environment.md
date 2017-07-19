@@ -1,0 +1,19 @@
+## Deployment Environment
+
+- Requires Java 8 or higher
+- Requires signed certificate in server's JVM keystore
+- Requires Oracle 12g database
+
+
+## Dependencies
+
+Training Wheels leverages Maven and npm for dependency management.
+
+For all dependencies, please consult the [pom.xml](https://github.com/genesisb17/RideShare/blob/master/rideshare/pom.xml) and [package.json](https://github.com/genesisb17/RideShare/blob/master/rideshare/package.json)
+
+
+## Environment Variables
+
+- `RIDESHARE_DATABASE_URL`
+- `RIDESHARE_DATABASE_USERNAME`
+- `RIDESHARE_DATABASE_PASSWORD`
