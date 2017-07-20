@@ -1,5 +1,5 @@
 ## Data Model
-[ERD img]
+![ERD](https://s14.postimg.org/pr5ujxxtt/rideshare_erd.png)
 
 ## Dictionary
 - Available ride
