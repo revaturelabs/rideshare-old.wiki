@@ -1,4 +1,10 @@
 ## How Training Wheels works behind the scenes
-[paragraph-form description of architecture, flow, stack]
+This is a multi-tiered web application built on the Spring Boot framework. 
+
+Oracle Database
+Hibernate
+Spring Data
+AngularJS
+
 
 [pic??]
