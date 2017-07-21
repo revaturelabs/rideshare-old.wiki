@@ -18,6 +18,7 @@ When creating Bootstrap elements, make sure elements on the same page have uniqu
 
 When using an accordion with `ng-repeat`, the `data-target` and `id` of the collapsible `div` both need to be unique. The best way to autogenerate an `id` is to use of AngularJS Expression bindings so the `id` of the current element will be placed into the tag.
 
+google maps api stuff here too
 Talk about path, folders where they should be stored??? \RideShare\rideshare\src\main\webapp
 Someone that’s not theresa or chantel is going to have to add the webpack stuff (´・◡・｀)
 
