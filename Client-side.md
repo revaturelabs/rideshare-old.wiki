@@ -4,7 +4,7 @@ Web page content is built in HTML5. All the HTML web pages are created as partia
 
 Individual controllers are written in JavaScript in each page. Naming conventions for the JavaScript controllers should follow their HTML counterparts with .controller added. Ergo, a controller for the _driver.html_ should be named _driver.controller.js_.  All JavaScript controllers must be mapped in the [app.js](https://github.com/genesisb17/RideShare/blob/master/rideshare/src/main/webapp/static/app.js) file. As mentioned in the [[Development Process page|https://github.com/genesisb17/RideShare/wiki/Development-Process#logging]], logging should not be done with console.log() statements for completed JavaScript controllers. 
 
-AngularJS talk about stuff here? data-binding , forms, directives?  
+AngularJS talk about stuff here? data-binding , forms, directives?  ui-router
 
 The Date/Time Picker is a custom AngularJS directive used in the Ride models. More information about this component can be found at this [[repository|https://github.com/dalelotts/angular-bootstrap-datetimepicker]].
 
@@ -13,7 +13,8 @@ The only section of the app.css that has not been pre-defined by Revature is the
 
 A few Bootstrap elements are included in the application to ensure the site is responsive, namely the navigation bar, the tabs, and the accordion.
 
-When creating Bootstrap elements, make sure elements on the same page have unique `id`s. **Note:** Any Bootstrap element that users an anchor tag, `<a>`, needs to have the `target = “_self”` attribute so the UI-Router knows the link should not navigate to a new view.
+When creating Bootstrap elements, make sure elements on the same page have unique `id`s. 
+**Note:** Any Bootstrap element that users an anchor tag, `<a>`, needs to have the `target = “_self”` attribute so the UI-Router knows the link should not navigate to a new view.
 
 When using an accordion with `ng-repeat`, the `data-target` and `id` of the collapsible `div` both need to be unique. The best way to autogenerate an `id` is to use of AngularJS Expression bindings so the `id` of the current element will be placed into the tag.
 
