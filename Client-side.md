@@ -4,5 +4,8 @@
 [uml img]
 
 ## Technologies
-- asdf
-- qwerty
+- HTML
+- AngularJS
+- JavaScript 
+- Bootstrap
+- CSS
