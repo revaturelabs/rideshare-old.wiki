@@ -4,8 +4,8 @@ Web page content is built in HTML5. Web pages are styled with CSS [version numbe
 [uml img]
 
 ## Technologies
-- HTML
+- HTML5
 - AngularJS
 - JavaScript 
-- Bootstrap
+- Bootstrap 3
 - CSS
