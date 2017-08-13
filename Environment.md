@@ -1,7 +1,7 @@
 ## Development Environment
 
 - Requires Java 8 or higher
-- Requires Node.js v6.11.x or higher
+- Requires Node.js v6.11.x or higher (just use the latest available version so you get a newer version of npm)
 - Requires Oracle 12g database (to test the application)
 
 
