@@ -1,7 +1,6 @@
 ## Deployment Environment
 
 - Requires Java 8 or higher
-- Requires signed certificate in server's JVM keystore
 - Requires Oracle 12g database
 
 
