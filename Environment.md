@@ -1,7 +1,8 @@
-## Deployment Environment
+## Development Environment
 
 - Requires Java 8 or higher
-- Requires Oracle 12g database
+- Requires Node.js v6.11.x or higher
+- Requires Oracle 12g database (to test the application)
 
 
 ## Dependencies
