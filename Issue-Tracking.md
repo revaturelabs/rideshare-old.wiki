@@ -18,7 +18,7 @@ An issue must be assigned a descriptive label:
 - **Bug:** reporting unexpected behavior in the production system
 - **Enhancement:** new ways to improve non-functional requirements (performance, security, maintainability, etc)
 - **Cosmetic:** UI/UX improvements, alignment with Revature branding guidelines, etc
-- **Production:** a change that is necessary before the application can be put into full production
+- **Production:** a change not related to application functionality that is necessary before the application can be put into full production
 - **Question:** general questions and suggestions
 
 When a new issue is raised, the application support team must respond by attaching a priority label to the issue and assigning the ticket to a team member. If no resources are available to respond to the ticket, leave the Assignee blank until another wave of developers arrive. Only one priority label may be selected from the following:
