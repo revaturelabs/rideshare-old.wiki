@@ -6,6 +6,7 @@ View routing is managed using UI-Router. Router states are registered dynamicall
 
  As mentioned in the [[Development Process page|https://github.com/genesisb17/RideShare/wiki/Development-Process#logging]], logging should not be done with console.log() statements for completed JavaScript controllers.
 
+**Don't just go and download javascript or css files and stick them in the project. Don't add links or script tags to index.html.**
 To add new third-party dependencies to the client application please locate the desired dependency on either [npmjs.com](https://www.npmjs.com/) or [GitHub](https://github.com) and use `npm i --save NPM_PACKAGE_NAME` or `npm i --save github:GITHUB_USERNAME/REPO_NAME` respectively to add it to the package.json file. If the dependency's documentation does not provide any explanation for using it with webpack, then simply include an `import` statement in [app.js](https://github.com/genesisb17/RideShare/blob/master/rideshare/src/main/webapp/static/app.js) like the one used to import angular.js. These instructions apply to both JavaScript and CSS dependencies. Prefer obtaining dependencies from npm over GitHub. If you are importing an AngularJS module, you must also include its name in the call to `angular.module()`.
 
 The Date/Time Picker is a custom AngularJS directive used in the Ride models. More information about this component can be found at this [[repository|https://github.com/dalelotts/angular-bootstrap-datetimepicker]].
@@ -23,9 +24,6 @@ When using an accordion with `ng-repeat`, the `data-target` and `id` of the coll
 
 google maps api stuff here too
 The Google Maps API was utilized to provide a map view of routes and common points of interest, as well as for maintaining the coordinates of locations. You can learn more about the Geocoding API, which was used for latitude and longitude retrieval, [[here|https://developers.google.com/maps/documentation/geocoding/intro]].  
-
-Talk about path, folders where they should be stored??? \RideShare\rideshare\src\main\webapp
-Someone that’s not theresa or chantel is going to have to add the webpack stuff (´・◡・｀)
 
 [uml img]
 
